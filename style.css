@@ -1,0 +1,539 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+nav{
+    background-color: rgba(25, 135, 84, 1);
+    color: rgba(244, 245, 244, 0.68);
+    height: 60px;
+    width: 1260px;
+    display: flex;
+    align-items: center;  
+    font-weight:bold;
+    font-size: 20px;
+    position: sticky;
+} 
+nav img {
+    height: 45px;
+    padding-left: 90px;
+    padding-right: 20px;
+}
+
+ul{
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    padding-left: 450px;
+
+}
+ul li a{
+    text-decoration: none;
+    color: aliceblue;
+}
+/* nav end */
+/* banner start */
+.banner{
+    height: 450px;
+    padding: 50px;
+    width: 1260px;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(239, 233, 233);
+}
+.b-text h1{
+    font-size: 50px;
+    padding: 20px;
+}
+.b-text{
+    height: 350px; 
+    width: 500px;
+}
+.banner img {
+   border-radius: 3%;
+    height: 350px; 
+    width: 580px;
+}
+.btn-1{
+    background-color: rgb(227, 201, 6);
+    height: 40px;
+    width: 130px;
+    text-align: center;
+    padding: 10px;
+    margin-top: 50px;
+    border: none;
+    border-radius: 3px;
+    font-size: 15px;
+
+}
+button a {
+    text-decoration: none;
+    color: rgb(13, 13, 13);
+}
+  /* <!-- banner end  --!> */
+    /* <!-- card start --> */
+ .card{
+    height: 450px;
+    width: 1260px;
+    padding-top: 30px;
+
+ }
+ .card h1{
+    padding-left: 450px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    font-weight: bold;
+ }
+ .c-p{
+    padding-left: 370px;
+    font-size: 25px;
+
+ }
+ .m-1{
+       display: flex;
+      justify-content: space-around;
+ }
+ .card-1{
+    height: 300px;
+    width: 300px;
+    padding: 20px;
+    margin: 20px;
+    background-color: rgb(232, 232, 232);
+    border-radius: 5px;
+    align-items: center;
+    text-align: center;
+
+ }
+ .card-1 img{
+    height: 150px;
+    width: 250px;
+ }
+.card-1 h3 {
+    padding: 20px;
+}
+
+.card-2{
+    height: 300px;
+    width: 300px;
+    padding: 15px;
+    margin: 20px;
+    background-color: rgb(232, 232, 232);
+    border-radius: 5px;
+    align-items: center;
+    text-align: center;
+
+ }
+ .card-2 img{
+    height: 150px;
+    width: 250px;
+ }
+.card-2 h3 {
+    padding: 15px;
+}
+
+ .card-3{
+    height: 300px;
+    width: 300px;
+    padding: 20px;
+    margin: 20px;
+    background-color: rgb(232, 232, 232);
+    border-radius: 5px;
+    align-items: center;
+    text-align: center;
+
+ }
+ .card-3 img{
+    height: 150px;
+    width: 250px;
+ }
+.card-3 h3 {
+    padding: 20px;
+}
+/* card end  */
+/* second card start  */
+
+.c-2{
+    height: 650px;
+    width: 1260px; 
+    padding-top: 30px;
+
+ }
+ .c-2 h1{
+    padding-left: 530px;
+    margin-bottom: 20px;
+    margin-top: 10px;
+    font-weight: bold;
+
+ }
+ .c-p{
+    padding-left: 400px;
+    font-size: 25px;
+ }
+
+
+
+
+.another-one{
+    display: flex;
+     height: 450px;
+    width: 1260px;
+    padding-top: 30px;
+}
+ .card-01{
+    height: 380px;
+    width: 280px;
+    margin: 20px;
+    background-color: rgb(255, 246, 246);
+    border-radius: 5px;
+
+ }
+ .card-01 img{
+    height: 200px;
+    width: 270px;
+    padding-left: 10px;
+ }
+.card-01 h3 {
+ padding-top: 10px;
+ padding-bottom: 10px;
+ padding-left: 10px;
+}
+.card-01  p {
+    padding-left: 10px;
+}
+.txt-1{
+    font-size: small;
+    padding: 5px;
+    padding-left: 10px;
+    padding-top:  20px;
+
+}
+
+ .card-02{
+    height: 380px;
+    width: 280px;
+    margin: 20px;
+    background-color: rgb(255, 246, 246);
+    border-radius: 5px;
+
+ }
+ .card-02 img{
+    height: 200px;
+    width: 270px;
+    padding-left: 10px;
+ }
+.card-02 h3 {
+ padding-top: 10px;
+ padding-bottom: 10px;
+ padding-left: 10px;
+}
+.card-02 p {
+    padding-left: 10px;
+}
+.txt-2{
+    font-size: small;
+    padding: 5px;
+    padding-top: 20px;
+    padding-left: 10px;
+
+}
+
+.card-03{
+    height: 380px;
+    width: 280px;
+    margin: 20px;
+    background-color: rgb(255, 246, 246);
+    border-radius: 5px;
+
+ }
+ .card-03 img{
+    height: 200px;
+    width: 270px;
+    padding-left: 10px;
+ }
+.card-03 h3 {
+ padding-top: 10px;
+ padding-bottom: 10px;
+ padding-left: 10px;
+}
+.card-03 p {
+    padding-left: 10px;
+}
+.txt-3{
+    font-size: small;
+    padding: 5px;
+    padding-top: 20px;
+    padding-left: 10px;
+}
+
+.card-04{
+    height: 380px;
+    width: 280px;
+    margin: 20px;
+    background-color: rgb(255, 246, 246);
+    border-radius: 5px;
+
+ }
+ .card-04 img{
+    height: 200px;
+    width: 270px;
+    padding-left: 10px;
+ }
+.card-04 h3 {
+ padding-top: 10px;
+ padding-bottom: 10px;
+ padding-left: 10px;
+}
+.card-04 p {
+    padding-left: 10px;
+}
+.txt-4{
+    font-size: small;
+    padding: 5px;
+    padding-top: 20px;
+    padding-left: 10px;
+}
+.c-btn {
+    background-color: rgba(25, 135, 84, 1);
+    font-size: 22px;
+    border-radius: 4px;
+    height: 45px;
+    width: 200px;
+    margin-left: 535px;
+
+}
+ .c-btn a {
+    color: aliceblue;
+ }
+
+ .hudai{
+    height: 220px;
+    width: 1260px;
+    background-color:rgba(25, 135, 84, 1); 
+    margin-top: 60px;
+ }
+ .main-hudai{
+    display: flex;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    padding-left: 30px;
+    padding-right: 30px;
+    color: white;
+    justify-content: space-between;
+ }
+
+
+ .hudai-1{
+    height: 130px;
+    width: 270px;
+    align-items: center;
+    text-align: center;
+    
+ }
+ .hudai-head{
+    font-size: 60px;
+    font-weight: bold;
+ }
+ 
+ .hudai-2{
+    height: 130px;
+    width: 270px;
+
+ }
+ 
+ .hudai-3{
+    height: 130px;
+    width: 270px;
+
+ }
+ 
+ .hudai-4{
+    height: 130px;
+    width: 270px;
+
+ }
+
+ .last-one{
+    height: 200px;
+    width: 1260px;
+    text-align: center;
+    align-items: center;
+
+ }
+ .last-h{
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 20px;
+ }
+ .last-d p {
+    margin-bottom: 20px;
+ }
+.l-btn{
+    display: flex;
+    justify-content: center;
+
+}
+ .l-btn-1{
+    background-color: rgba(25, 135, 84, 1);
+    font-size: 22px;
+    border-radius: 5px;
+    height: 35px;
+    width:200px;
+    
+    color: white;
+}
+
+ .l-btn-2{
+    background-color: rgb(244, 249, 247);
+    font-size: 22px;
+    border-radius: 5px;
+    height: 35px;
+    width: 200px;
+    
+    color: rgba(25, 135, 84, 1);
+}
+
+ .l-btn a{
+    text-decoration: none;
+ }
+
+ .banner-5{
+    height: 370px;
+    width: 1260px;
+    background-color: rgb(20, 17, 17);
+    padding-top: 40px;
+    padding-left: 50px;
+    padding-right: 50px;
+    color: white;
+}
+
+.footer{
+    display: flex;
+}
+.leg-1{
+    height: 250px;
+    width: 300px;
+    color: white;
+}
+.leg-h{
+    height: 50px;
+    width: 340px;
+    display: flex;
+    font-weight: bold;
+    font-size: 20px;
+    padding-bottom: 40px;
+
+}
+.leg-h img{
+    height: 30px;
+    width: 35px;
+
+}
+.leg-p{
+    font-size: 17px;
+}
+.leg-icon{
+    display: flex;
+    padding-top: 30px;
+}
+.icon-1 img{
+    height: 30px;
+    width: 30px;
+    padding-right: 15px;
+}
+.icon-2 img{
+    height: 30px;
+    width: 50px;
+    padding-right: 15px;
+}
+.icon-3 img{
+    height: 30px;
+    width: 45px;
+    padding-right: 15px;
+}
+.icon-4 img{
+    height: 30px;
+    width: 35px;
+}
+
+.leg-2{
+    height: 250px;
+    width: 300px;
+    text-align: center;
+}
+.l-2-h{
+    font-size: 25px;
+    font-weight: bold;
+    padding-bottom: 30px;
+}
+.leg-2 li {
+  list-style: none;
+}
+.leg-2 ol a {
+    text-align: center;
+    text-decoration: none;
+    color: white;
+}
+.li-1 {
+   padding-top: 12px;
+   padding-bottom: 12px;
+}
+.li-2 {
+   padding-top: 12px;
+   padding-bottom: 20px;
+}
+.leg-3{
+    height: 250px;
+    width: 300px; 
+}
+.leg-3 li {
+  list-style: none;
+}
+.leg-3 ol a {
+    text-align: center;
+    text-decoration: none;
+    color: white;
+}
+
+.leg-4{
+    height: 250px;
+    width: 300px;
+    
+}
+.l-4-1{
+    display: flex;
+    text-align: center;
+    align-items: center;
+}
+
+.l-4-1 img{
+    height: 30px;
+    width: 30px;
+    padding-right: 5px;
+}
+.l-4-2{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.l-4-2 img{
+    height: 30px;
+    width: 30px;
+    padding-right: 5px;
+}
+
+.l-4-3{
+    display: flex;
+    text-align: center;
+    align-items: center;
+}
+
+.l-4-3 img{
+    height: 30px;
+    width: 30px;
+    padding-right: 5px;
+}
